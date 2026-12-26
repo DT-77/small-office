@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" role="img" aria-label="The six steps in order: network, staff accounts, security rules, backup, weekly report, support tickets" font-family="'Segoe UI', system-ui, sans-serif">
+<rect width="880" height="170" fill="#ffffff"/>
+<rect x="14" y="28" width="128" height="114" rx="6" fill="#0f52cc" stroke="#0f52cc" stroke-width="1.5"/>
+<text x="26" y="56" font-size="15" font-weight="700" fill="#ffffff">1</text><text x="26" y="80" font-size="15" font-weight="700" fill="#ffffff">Network</text><text x="26" y="104" font-size="14" fill="#ffffff">One way in</text><text x="26" y="123" font-size="14" fill="#ffffff">and out</text>
+<path d="M143 85h8" stroke="#1b1f24" stroke-width="1.5"/><path d="M157 85l-7 -4v8z" fill="#1b1f24"/>
+<rect x="158" y="28" width="128" height="114" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="170" y="56" font-size="15" font-weight="700" fill="#0f52cc">2</text><text x="170" y="80" font-size="15" font-weight="700" fill="#1b1f24">Staff accounts</text><text x="170" y="104" font-size="14" fill="#4a5360">Right folder,</text><text x="170" y="123" font-size="14" fill="#4a5360">right people</text>
+<path d="M287 85h8" stroke="#1b1f24" stroke-width="1.5"/><path d="M301 85l-7 -4v8z" fill="#1b1f24"/>
+<rect x="302" y="28" width="128" height="114" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="314" y="56" font-size="15" font-weight="700" fill="#0f52cc">3</text><text x="314" y="80" font-size="15" font-weight="700" fill="#1b1f24">Security rules</text><text x="314" y="104" font-size="14" fill="#4a5360">Same on</text><text x="314" y="123" font-size="14" fill="#4a5360">every PC</text>
+<path d="M431 85h8" stroke="#1b1f24" stroke-width="1.5"/><path d="M445 85l-7 -4v8z" fill="#1b1f24"/>
+<rect x="446" y="28" width="128" height="114" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="458" y="56" font-size="15" font-weight="700" fill="#0f52cc">4</text><text x="458" y="80" font-size="15" font-weight="700" fill="#1b1f24">Backup</text><text x="458" y="104" font-size="14" fill="#4a5360">Two copies,</text><text x="458" y="123" font-size="14" fill="#4a5360">every night</text>
+<path d="M575 85h8" stroke="#1b1f24" stroke-width="1.5"/><path d="M589 85l-7 -4v8z" fill="#1b1f24"/>
+<rect x="590" y="28" width="128" height="114" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="602" y="56" font-size="15" font-weight="700" fill="#0f52cc">5</text><text x="602" y="80" font-size="15" font-weight="700" fill="#1b1f24">Weekly report</text><text x="602" y="104" font-size="14" fill="#4a5360">What to do</text><text x="602" y="123" font-size="14" fill="#4a5360">today</text>
+<path d="M719 85h8" stroke="#1b1f24" stroke-width="1.5"/><path d="M733 85l-7 -4v8z" fill="#1b1f24"/>
+<rect x="734" y="28" width="128" height="114" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="746" y="56" font-size="15" font-weight="700" fill="#0f52cc">6</text><text x="746" y="80" font-size="15" font-weight="700" fill="#1b1f24">Support tickets</text><text x="746" y="104" font-size="14" fill="#4a5360">Cause, repair,</text><text x="746" y="123" font-size="14" fill="#4a5360">prevention</text>
+</svg>

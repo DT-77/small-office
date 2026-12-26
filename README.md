@@ -30,10 +30,7 @@ Some checks use made-up input, such as a backup log from two days ago. The resul
 
 Each step needs the one before it. There is no point in accounts without a network, or in updates without a backup to go back to.
 
-```mermaid
-flowchart LR
-  A[1. Network] --> B[2. Staff accounts] --> C[3. Security rules] --> D[4. Backup] --> E[5. Weekly report and updates] --> F[6. Support tickets]
-```
+![The six steps in order: network, staff accounts, security rules, backup, weekly report and updates, support tickets](docs/workflow.svg)
 
 Changes to accounts and rules are always made the same way: **change a list, practise, do it, test it.** Practice mode shows what would happen and changes nothing. So a mistake is seen before it reaches anybody.
 
