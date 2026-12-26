@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" aria-labelledby="t d" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Kelip Lighting office network</title>
+  <desc id="d">Three virtual machines on one laptop. DC01, a Windows Server, and PC01, a Windows 11 PC, sit on a private office network. LX01, a Linux server, is the only machine with a second network card, so all traffic to the internet goes through it.</desc>
+  <rect width="880" height="560" fill="#ffffff"/>
+
+  <rect x="340" y="24" width="200" height="46" rx="6" fill="#ffffff" stroke="#7b879b" stroke-width="1.5"/>
+  <text x="440" y="53" text-anchor="middle" font-size="17" font-weight="600" fill="#10151f">Internet</text>
+
+  <rect x="24" y="112" width="832" height="428" rx="10" fill="#ffffff" stroke="#7b879b" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="44" y="142" font-size="15" fill="#4a5364">One laptop, running VMware Workstation</text>
+
+  <line x1="440" y1="70" x2="440" y2="160" stroke="#10151f" stroke-width="2"/>
+
+  <rect x="270" y="160" width="340" height="112" rx="6" fill="#1054cc"/>
+  <text x="290" y="191" font-size="19" font-weight="700" fill="#ffffff">LX01</text>
+  <text x="590" y="191" text-anchor="end" font-size="15" font-family="Consolas, 'Courier New', monospace" fill="#ffffff">10.84.20.1</text>
+  <text x="290" y="219" font-size="15" fill="#ffffff">Ubuntu Server 26.04, 2 GB memory</text>
+  <text x="290" y="247" font-size="15" fill="#ffffff">Router and firewall: the only way out</text>
+
+  <rect x="48" y="316" width="784" height="200" rx="8" fill="#f1f5fd" stroke="#d3dbe8" stroke-width="1.5"/>
+  <text x="68" y="346" font-size="15" font-weight="600" fill="#1054cc">Office network</text>
+  <text x="812" y="346" text-anchor="end" font-size="15" font-family="Consolas, 'Courier New', monospace" fill="#1054cc">10.84.20.0/24</text>
+
+  <path d="M440 272 V368 M238 390 V368 H642 V390" fill="none" stroke="#10151f" stroke-width="2"/>
+
+  <rect x="68" y="390" width="340" height="106" rx="6" fill="#ffffff" stroke="#10151f" stroke-width="1.5"/>
+  <text x="88" y="420" font-size="19" font-weight="700" fill="#10151f">DC01</text>
+  <text x="388" y="420" text-anchor="end" font-size="15" font-family="Consolas, 'Courier New', monospace" fill="#10151f">10.84.20.10</text>
+  <text x="88" y="448" font-size="15" fill="#4a5364">Windows Server 2025, 4 GB memory</text>
+  <text x="88" y="475" font-size="15" fill="#4a5364">Staff accounts, names, shared files</text>
+
+  <rect x="472" y="390" width="340" height="106" rx="6" fill="#ffffff" stroke="#10151f" stroke-width="1.5"/>
+  <text x="492" y="420" font-size="19" font-weight="700" fill="#10151f">PC01</text>
+  <text x="792" y="420" text-anchor="end" font-size="15" font-family="Consolas, 'Courier New', monospace" fill="#10151f">10.84.20.101</text>
+  <text x="492" y="448" font-size="15" fill="#4a5364">Windows 11 Enterprise, 4 GB memory</text>
+  <text x="492" y="475" font-size="15" fill="#4a5364">A staff member's computer</text>
+</svg>

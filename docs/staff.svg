@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" width="880" height="470" role="img" aria-labelledby="t d" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">From the staff list to the accounts</title>
+  <desc id="d">You change the staff list, practise, and then update the accounts. A new starter gets an account and one folder. Someone who changes jobs loses the old folder and gets the new one. A leaver's account is locked and their files stay.</desc>
+  <rect width="880" height="470" fill="#ffffff"/>
+
+  <rect x="24" y="24" width="248" height="106" rx="6" fill="#ffffff" stroke="#10151f" stroke-width="1.5"/>
+  <text x="44" y="56" font-size="19" font-weight="700" fill="#10151f">1. The list</text>
+  <text x="44" y="84" font-size="15" fill="#4a5364">One line for each person.</text>
+  <text x="44" y="108" font-size="15" fill="#4a5364">This is all you change.</text>
+
+  <rect x="316" y="24" width="248" height="106" rx="6" fill="#ffffff" stroke="#1054cc" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="336" y="56" font-size="19" font-weight="700" fill="#1054cc">2. Practice mode</text>
+  <text x="336" y="84" font-size="15" fill="#4a5364">Shows what would happen.</text>
+  <text x="336" y="108" font-size="15" fill="#4a5364">Changes nothing.</text>
+
+  <rect x="608" y="24" width="248" height="106" rx="6" fill="#1054cc"/>
+  <text x="628" y="56" font-size="19" font-weight="700" fill="#ffffff">3. The real run</text>
+  <text x="628" y="84" font-size="15" fill="#ffffff">Makes the accounts match</text>
+  <text x="628" y="108" font-size="15" fill="#ffffff">the list, and keeps a log.</text>
+
+  <path d="M272 77 H306 M564 77 H598" stroke="#10151f" stroke-width="2"/>
+  <path d="M304 71 L314 77 L304 83 Z M596 71 L606 77 L596 83 Z" fill="#10151f"/>
+
+  <path d="M732 130 V166" stroke="#10151f" stroke-width="2"/>
+  <path d="M726 164 L732 174 L738 164 Z" fill="#10151f"/>
+
+  <rect x="24" y="176" width="832" height="270" rx="8" fill="#f1f5fd" stroke="#d3dbe8" stroke-width="1.5"/>
+  <text x="44" y="206" font-size="15" font-weight="600" fill="#1054cc">What happens to the account</text>
+  <rect x="578" y="193" width="16" height="16" rx="3" fill="#1054cc"/>
+  <text x="602" y="206" font-size="15" fill="#4a5364">can open it</text>
+  <rect x="704" y="193" width="16" height="16" rx="3" fill="#ffffff" stroke="#7b879b" stroke-width="1.5"/>
+  <text x="728" y="206" font-size="15" fill="#4a5364">can't open it</text>
+
+  <g font-size="15" fill="#4a5364">
+    <rect x="44" y="224" width="250" height="202" rx="6" fill="#ffffff" stroke="#10151f" stroke-width="1.5"/>
+    <text x="64" y="256" font-size="19" font-weight="700" fill="#10151f">New starter</text>
+    <text x="64" y="284">Gets an account, and a first</text>
+    <text x="64" y="306">password they must change.</text>
+    <rect x="64" y="330" width="100" height="30" rx="4" fill="#1054cc"/>
+    <text x="114" y="350" text-anchor="middle" font-weight="600" fill="#ffffff">Sales</text>
+    <rect x="174" y="330" width="100" height="30" rx="4" fill="#ffffff" stroke="#7b879b" stroke-width="1.5"/>
+    <text x="224" y="350" text-anchor="middle">Design</text>
+    <text x="64" y="392">Opens the folder of their own</text>
+    <text x="64" y="412">department, and no other.</text>
+
+    <rect x="315" y="224" width="250" height="202" rx="6" fill="#ffffff" stroke="#10151f" stroke-width="1.5"/>
+    <text x="335" y="256" font-size="19" font-weight="700" fill="#10151f">Job change</text>
+    <text x="335" y="284">Keeps the same account and</text>
+    <text x="335" y="306">the same password.</text>
+    <rect x="335" y="330" width="100" height="30" rx="4" fill="#ffffff" stroke="#7b879b" stroke-width="1.5"/>
+    <text x="385" y="350" text-anchor="middle">Sales</text>
+    <rect x="445" y="330" width="100" height="30" rx="4" fill="#1054cc"/>
+    <text x="495" y="350" text-anchor="middle" font-weight="600" fill="#ffffff">Design</text>
+    <text x="335" y="392">The old folder closes and</text>
+    <text x="335" y="412">the new one opens.</text>
+
+    <rect x="586" y="224" width="250" height="202" rx="6" fill="#ffffff" stroke="#10151f" stroke-width="1.5"/>
+    <text x="606" y="256" font-size="19" font-weight="700" fill="#10151f">Leaver</text>
+    <text x="606" y="284">Is locked out from the day</text>
+    <text x="606" y="306">after their last day.</text>
+    <rect x="606" y="330" width="100" height="30" rx="4" fill="#ffffff" stroke="#7b879b" stroke-width="1.5"/>
+    <text x="656" y="350" text-anchor="middle">Sales</text>
+    <rect x="716" y="330" width="100" height="30" rx="4" fill="#ffffff" stroke="#7b879b" stroke-width="1.5"/>
+    <text x="766" y="350" text-anchor="middle">Design</text>
+    <text x="606" y="392">The account and the files stay.</text>
+    <text x="606" y="412">Nothing is ever deleted.</text>
+  </g>
+</svg>

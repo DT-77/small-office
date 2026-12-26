@@ -1,0 +1,2 @@
+instance-id: {{BUILD_ID}}
+local-hostname: lx01

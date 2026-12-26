@@ -1,0 +1,12 @@
+# Passwords, keys, install discs and machines live in C:\SmallOffice, not here.
+# These lines are a safety net, in case one is ever copied in by mistake.
+*-password.xml
+first-passwords.csv
+*-key
+*-key.pub
+known-hosts
+*.iso
+*.vmdk
+*.vmx
+*.nvram
+*.vmem

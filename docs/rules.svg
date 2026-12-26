@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-labelledby="t d" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">From the rules file to every PC</title>
+  <desc id="d">You change the rules file, practise, and then set the rules. They go into Group Policy on DC01. For every account: a password has at least 14 characters, and three wrong guesses lock the account for 15 minutes. For every staff PC: the screen locks after 5 minutes, USB storage is blocked, and the firewall only answers pings from the office.</desc>
+  <rect width="880" height="440" fill="#ffffff"/>
+
+  <rect x="24" y="24" width="248" height="106" rx="6" fill="#ffffff" stroke="#10151f" stroke-width="1.5"/>
+  <text x="44" y="56" font-size="19" font-weight="700" fill="#10151f">1. The rules file</text>
+  <text x="44" y="84" font-size="15" fill="#4a5364">One line for each rule.</text>
+  <text x="44" y="108" font-size="15" fill="#4a5364">This is all you change.</text>
+
+  <rect x="316" y="24" width="248" height="106" rx="6" fill="#ffffff" stroke="#1054cc" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="336" y="56" font-size="19" font-weight="700" fill="#1054cc">2. Practice mode</text>
+  <text x="336" y="84" font-size="15" fill="#4a5364">Shows what would happen.</text>
+  <text x="336" y="108" font-size="15" fill="#4a5364">Changes nothing.</text>
+
+  <rect x="608" y="24" width="248" height="106" rx="6" fill="#1054cc"/>
+  <text x="628" y="56" font-size="19" font-weight="700" fill="#ffffff">3. The real run</text>
+  <text x="628" y="84" font-size="15" fill="#ffffff">Puts the rules into Group</text>
+  <text x="628" y="108" font-size="15" fill="#ffffff">Policy, and keeps a log.</text>
+
+  <path d="M272 77 H306 M564 77 H598" stroke="#10151f" stroke-width="2"/>
+  <path d="M304 71 L314 77 L304 83 Z M596 71 L606 77 L596 83 Z" fill="#10151f"/>
+
+  <path d="M732 130 V152 M133 152 H732 M133 151 V170 M559 151 V170" stroke="#10151f" stroke-width="2" fill="none"/>
+  <path d="M127 168 L133 178 L139 168 Z M553 168 L559 178 L565 168 Z" fill="#10151f"/>
+
+  <rect x="24" y="180" width="218" height="236" rx="8" fill="#f1f5fd" stroke="#d3dbe8" stroke-width="1.5"/>
+  <text x="40" y="208" font-size="15" font-weight="600" fill="#1054cc">For every account</text>
+  <rect x="262" y="180" width="594" height="236" rx="8" fill="#f1f5fd" stroke="#d3dbe8" stroke-width="1.5"/>
+  <text x="278" y="208" font-size="15" font-weight="600" fill="#1054cc">For every staff PC</text>
+
+  <g fill="#ffffff" stroke="#10151f" stroke-width="1.5">
+    <rect x="40" y="224" width="186" height="176" rx="6"/>
+    <rect x="278" y="224" width="178" height="176" rx="6"/>
+    <rect x="470" y="224" width="178" height="176" rx="6"/>
+    <rect x="662" y="224" width="178" height="176" rx="6"/>
+  </g>
+
+  <g fill="#1054cc" stroke="none">
+    <circle cx="61" cy="250" r="4.5"/><circle cx="75" cy="250" r="4.5"/><circle cx="89" cy="250" r="4.5"/><circle cx="103" cy="250" r="4.5"/><circle cx="117" cy="250" r="4.5"/>
+  </g>
+  <g fill="none" stroke="#1054cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="295" y="248" width="18" height="13" rx="2"/>
+    <path d="M299 248 V244 A5 5 0 0 1 309 244 V248"/>
+    <rect x="488" y="245" width="17" height="12" rx="2"/>
+    <path d="M505 247 H512 V255 H505 M486 262 L515 240"/>
+    <path d="M680 241 H704 V261 H680 Z M680 251 H704 M692 241 V251 M686 251 V261 M698 251 V261"/>
+  </g>
+
+  <g font-size="19" font-weight="700" fill="#10151f">
+    <text x="56" y="292">Passwords</text>
+    <text x="294" y="292">Screen lock</text>
+    <text x="486" y="292">USB storage</text>
+    <text x="678" y="292">Firewall</text>
+  </g>
+  <g font-size="15" fill="#4a5364">
+    <text x="56" y="318">At least 14 characters.</text>
+    <text x="56" y="340">Three wrong guesses</text>
+    <text x="56" y="362">lock the account for</text>
+    <text x="56" y="384">15 minutes.</text>
+
+    <text x="294" y="318">After 5 minutes</text>
+    <text x="294" y="340">without mouse or</text>
+    <text x="294" y="362">keyboard.</text>
+
+    <text x="486" y="318">Sticks, drives and</text>
+    <text x="486" y="340">phones are blocked.</text>
+    <text x="486" y="362">Mice and keyboards</text>
+    <text x="486" y="384">still work.</text>
+
+    <text x="678" y="318">Answers pings from</text>
+    <text x="678" y="340">the office. Refuses</text>
+    <text x="678" y="362">everything else that</text>
+    <text x="678" y="384">wants to come in.</text>
+  </g>
+</svg>

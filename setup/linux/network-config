@@ -1,0 +1,9 @@
+# LX01 has two network cards. Their names come from the slots they sit in,
+# and the build script always uses the same two slots: 160 and 192.
+version: 2
+ethernets:
+  ens160:                # outside: VMware hands it an address
+    dhcp4: true
+  ens192:                # the office: always the same address
+    addresses: ["{{ROUTER}}/24"]
+    link-local: []

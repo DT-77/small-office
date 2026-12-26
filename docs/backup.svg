@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-labelledby="t d" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Two copies of DC01, every night</title>
+  <desc id="d">Every night at 21:00 DC01 makes two copies. All of DC01 goes to its own second disk: the folders, the accounts, the rules and Windows itself. The department folders also go to LX01, another machine. DC01 can only hand a copy in there. It can't read, change or delete one. A deleted folder comes back from the second disk, and all of DC01 can be built again from it. If that disk is lost as well, or DC01 is taken over, the folders come back from LX01.</desc>
+  <rect width="880" height="400" fill="#ffffff"/>
+
+  <rect x="24" y="24" width="540" height="352" rx="8" fill="#f1f5fd" stroke="#d3dbe8" stroke-width="1.5"/>
+  <text x="44" y="54" font-size="15" font-weight="600" fill="#1054cc">DC01</text>
+  <rect x="620" y="24" width="236" height="352" rx="8" fill="#f1f5fd" stroke="#d3dbe8" stroke-width="1.5"/>
+  <text x="640" y="54" font-size="15" font-weight="600" fill="#1054cc">LX01, another machine</text>
+
+  <rect x="44" y="72" width="216" height="284" rx="6" fill="#1054cc"/>
+  <text x="64" y="106" font-size="19" font-weight="700" fill="#ffffff">Every night, 21:00</text>
+  <g font-size="15" fill="#ffffff">
+    <text x="64" y="138">Department folders</text>
+    <text x="64" y="162">Accounts</text>
+    <text x="64" y="186">House rules</text>
+    <text x="64" y="210">Windows itself</text>
+    <text x="64" y="256">If DC01 was off, it</text>
+    <text x="64" y="278">catches up after the</text>
+    <text x="64" y="300">next start.</text>
+  </g>
+
+  <g fill="#ffffff" stroke="#10151f" stroke-width="1.5">
+    <rect x="328" y="72" width="216" height="132" rx="6"/>
+    <rect x="640" y="224" width="196" height="132" rx="6"/>
+  </g>
+  <text x="348" y="104" font-size="19" font-weight="700" fill="#10151f">Second disk</text>
+  <g font-size="15" fill="#4a5364">
+    <text x="348" y="132">All of DC01.</text>
+    <text x="348" y="158">For a deleted folder,</text>
+    <text x="348" y="180">or to rebuild DC01.</text>
+  </g>
+  <text x="660" y="256" font-size="19" font-weight="700" fill="#10151f">Folders only</text>
+  <g font-size="15" fill="#4a5364">
+    <text x="660" y="284">For when that disk</text>
+    <text x="660" y="306">is lost as well, or</text>
+    <text x="660" y="328">DC01 is taken over.</text>
+  </g>
+
+  <path d="M260 138 H318 M260 290 H630" stroke="#10151f" stroke-width="2"/>
+  <path d="M316 132 L326 138 L316 144 Z M628 284 L638 290 L628 296 Z" fill="#10151f"/>
+  <text x="328" y="256" font-size="15" font-weight="600" fill="#1054cc">One way only</text>
+  <g font-size="15" fill="#4a5364">
+    <text x="328" y="278">DC01 can hand a copy in.</text>
+    <text x="328" y="316">It can't read, change or</text>
+    <text x="328" y="338">delete one there.</text>
+  </g>
+</svg>
